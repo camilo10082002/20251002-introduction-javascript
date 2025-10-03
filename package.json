@@ -1,0 +1,16 @@
+{
+  "name": "trabajo-javascript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "exercise-01": "node exercises/01-exercise.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/camilo10082002/20251002-introduction-javascript/issues"
+  },
+  "homepage": "https://github.com/camilo10082002/20251002-introduction-javascript#readme",
+  "description": ""
+}
