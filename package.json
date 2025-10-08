@@ -7,7 +7,12 @@
     "exercise-02": "node exercises/02-exercise.js",
     "exercise-03": "node exercises/03-exercise.js",
     "exercise-04": "node exercises/04-exercise.js",
-    "exercise-05": "node exercises/05-exercise.js"
+    "exercise-05": "node exercises/05-exercise.js",
+    "exercise-06": "node exercises/06-exercise.js",
+    "exercise-07": "node exercises/07-exercise.js",
+    "exercise-08": "node exercises/08-exercise.js",
+    "exercise-09": "node exercises/09-exercise.js",
+    "exercise-10": "node exercises/10-exercise.js"
   },
   "keywords": [],
   "author": "",
