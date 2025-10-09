@@ -22,7 +22,12 @@
     "exercise-17": "node exercises/17-exercise.js",
     "exercise-18": "node exercises/18-exercise.js",
     "exercise-19": "node exercises/19-exercise.js",
-    "exercise-20": "node exercises/20-exercise.js"
+    "exercise-20": "node exercises/20-exercise.js",
+    "exercise-21": "node exercises/21-exercise.js",
+    "exercise-22": "node exercises/22-exercise.js",
+    "exercise-23": "node exercises/23-exercise.js",
+    "exercise-24": "node exercises/24-exercise.js",
+    "exercise-25": "node exercises/25-exercise.js"
   },
   "keywords": [],
   "author": "",
